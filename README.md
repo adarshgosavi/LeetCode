@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/adarshgosavi/DSA-In-Java-/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/adarshgosavi/DSA-In-Java-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/adarshgosavi/DSA-In-Java-/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/adarshgosavi/DSA-In-Java-/tree/master/0724-find-pivot-index) |
 | [0832-flipping-an-image](https://github.com/adarshgosavi/DSA-In-Java-/tree/master/0832-flipping-an-image) |
 | [0977-squares-of-a-sorted-array](https://github.com/adarshgosavi/DSA-In-Java-/tree/master/0977-squares-of-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/adarshgosavi/DSA-In-Java-/tree/master/1207-unique-number-of-occurrences) |
@@ -213,4 +214,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/adarshgosavi/DSA-In-Java-/tree/master/0141-linked-list-cycle) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/adarshgosavi/DSA-In-Java-/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
